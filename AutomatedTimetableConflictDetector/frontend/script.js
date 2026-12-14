@@ -300,10 +300,4 @@ function showToast(msg, type = "ok") {
     setTimeout(() => el.remove(), 3000);
 }
 
-function escapeHtml(text) {
-    return String(text ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-}
+
